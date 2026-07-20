@@ -32,7 +32,7 @@ export async function POST() {
   const anthropic = getAnthropic();
   const message = await anthropic.messages.create({
     model: CLAUDE_MODEL,
-    max_tokens: 2048,
+    max_tokens: 8192,
     messages: [{ role: "user", content: prompt }],
   });
 
